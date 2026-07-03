@@ -23,5 +23,7 @@ dependencyResolutionManagement {
 }
 
 rootProject.name = "My Application"
+//test1
+
 
 include(":app")
