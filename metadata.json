@@ -1,0 +1,6 @@
+{
+  "name": "Pocket Task",
+  "description": "An offline-first educational daily quiz and learning hub.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
